@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Brasa & Aroma, cafetería restaurante de especialidad con cocina artesanal, brunch, eventos y reservas." />
+  <meta name="keywords" content="cafetería, restaurante, café de especialidad, brunch, Bogotá, reservas" />
+  <meta name="author" content="Brasa & Aroma" />
+  <meta property="og:title" content="Brasa & Aroma | Inicio" />
+  <meta property="og:description" content="Café de especialidad, cocina artesanal y experiencias memorables en un ambiente cálido y moderno." />
+  <meta property="og:type" content="website" />
+  <title>Brasa & Aroma | Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header>
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="index.html" aria-label="Brasa & Aroma - Inicio">
+        <span class="brand__mark">☕</span><span class="brand__text">Brasa & Aroma</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button>
+      <ul class="nav-menu" data-nav-menu>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="eventos.html">Eventos</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+        <li><a class="btn btn--small btn--primary" href="reservas.html">Reservar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="hero__decor hero__decor--one"></div>
+      <div class="hero__decor hero__decor--two"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="eyebrow">Café de especialidad · Cocina artesanal · Brunch</p>
+          <h1>Una experiencia cálida para comer bien, conversar mejor y volver pronto.</h1>
+          <p class="hero__lead">Combinamos granos seleccionados, platos frescos, panadería diaria y un servicio cuidado para crear momentos memorables desde el desayuno hasta la cena.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="menu.html">Explorar menú</a>
+            <a class="btn btn--secondary" href="reservas.html">Reservar mesa</a>
+          </div>
+          <div class="trust-row" aria-label="Reconocimientos">
+            <span>⭐ 4.8/5 en reseñas</span><span>☕ Café 100% colombiano</span><span>🥐 Panadería diaria</span>
+          </div>
+        </div>
+        <div class="hero__media reveal" aria-label="Café y brunch artesanal">
+          <div class="hero-card hero-card--main"></div>
+          <aside class="hero-card hero-card--floating">
+            <span class="hero-card__tag">Especial de temporada</span>
+            <strong>Latte miel especiada + tostada brioche</strong>
+            <small>Disponible hasta las 11:30 a.m.</small>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics section-sm"><div class="container metrics__grid" data-metrics></div></section>
+
+    <section class="section" id="experiencia">
+      <div class="container split-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">La experiencia</p>
+          <h2>Más que una cafetería: un lugar diseñado para cada momento del día.</h2>
+          <p>Desde una reunión rápida hasta una cena relajada, cuidamos ambiente, carta, música, aromas y atención para que cada visita fluya con naturalidad.</p>
+          <a class="btn btn--primary" href="nosotros.html">Conocer nuestra historia</a>
+        </div>
+        <div class="feature-grid" data-features></div>
+      </div>
+    </section>
+
+    <section class="section section--warm">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <p class="eyebrow">Carta seleccionada</p>
+          <h2>Productos destacados para antojos reales.</h2>
+          <p>Una muestra de nuestra carta. En la página de menú encontrarás la oferta completa filtrada por categorías.</p>
+        </div>
+        <div class="menu-grid menu-grid--preview" data-menu-preview></div>
+        <div class="center-actions reveal"><a class="btn btn--primary" href="menu.html">Ver menú completo</a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Galería</p>
+          <h2>Productos que también entran por los ojos.</h2>
+        </div>
+        <div class="gallery-grid" data-gallery></div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container events-grid">
+        <div class="reveal">
+          <p class="eyebrow eyebrow--light">Eventos y reservas privadas</p>
+          <h2>Brunch corporativo, celebraciones pequeñas y experiencias de café.</h2>
+          <p>Preparamos propuestas para equipos, cumpleaños, reuniones familiares y degustaciones.</p>
+          <a class="btn btn--light" href="eventos.html">Ver servicios para eventos</a>
+        </div>
+        <div class="event-card reveal">
+          <h3>Ideal para</h3>
+          <ul class="check-list check-list--light">
+            <li>Reuniones de equipo</li><li>Cumpleaños íntimos</li><li>Catas de café</li><li>Catering para oficinas</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand brand--footer" href="index.html"><span class="brand__mark">☕</span><span class="brand__text">Brasa & Aroma</span></a><p>Café de especialidad, cocina artesanal y hospitalidad cálida.</p></div>
+      <nav aria-label="Navegación de pie de página"><a href="menu.html">Menú</a><a href="eventos.html">Eventos</a><a href="reservas.html">Reservas</a></nav>
+      <p class="footer-copy">© <span data-current-year></span> Brasa & Aroma. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Volver arriba" data-back-to-top>↑</button>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

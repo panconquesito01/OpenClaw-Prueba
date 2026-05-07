@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Reserva una mesa en Brasa & Aroma o solicita información para eventos." />
+  <title>Reservas | Brasa & Aroma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" data-header><nav class="navbar container" aria-label="Navegación principal"><a class="brand" href="index.html"><span class="brand__mark">☕</span><span class="brand__text">Brasa & Aroma</span></a><button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button><ul class="nav-menu" data-nav-menu><li><a href="index.html">Inicio</a></li><li><a href="menu.html">Menú</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="ubicacion.html">Ubicación</a></li><li><a class="btn btn--small btn--primary" href="reservas.html">Reservar</a></li></ul></nav></header>
+  <main id="contenido">
+    <section class="page-hero page-hero--reservation"><div class="container page-hero__content reveal"><p class="eyebrow">Reservas</p><h1>Planeemos tu próxima visita.</h1><p>Completa el formulario para simular tu solicitud. La estructura queda lista para conectar luego con WhatsApp, email, n8n o backend.</p></div></section>
+    <section class="section reservation"><div class="container reservation-grid"><div class="reveal"><p class="eyebrow">Contacto</p><h2>Reserva mesa o solicita propuesta.</h2><p>Para grupos grandes o eventos privados, incluye detalles en el mensaje y te contactaremos con disponibilidad.</p><div class="contact-cards"><a href="tel:+573001234567">📞 +57 300 123 4567</a><a href="mailto:hola@brasayaroma.com">✉️ hola@brasayaroma.com</a><span>📍 Calle 45 #12-34, Bogotá</span></div></div><form class="reservation-form reveal" data-reservation-form novalidate><div class="form-row"><label>Nombre<input type="text" name="name" autocomplete="name" required /></label><label>Correo<input type="email" name="email" autocomplete="email" required /></label></div><div class="form-row"><label>Fecha<input type="date" name="date" required /></label><label>Personas<input type="number" name="people" min="1" max="28" value="2" required /></label></div><label>Mensaje<textarea name="message" rows="4" placeholder="Cuéntanos si celebras algo, tienes restricciones alimentarias o necesitas un espacio especial." required></textarea></label><button class="btn btn--primary" type="submit">Enviar solicitud</button><p class="form-feedback" role="status" aria-live="polite" data-form-feedback></p></form></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><a class="brand brand--footer" href="index.html"><span class="brand__mark">☕</span><span class="brand__text">Brasa & Aroma</span></a><p>Café de especialidad, cocina artesanal y hospitalidad cálida.</p></div><nav aria-label="Navegación de pie de página"><a href="menu.html">Menú</a><a href="eventos.html">Eventos</a><a href="reservas.html">Reservas</a></nav><p class="footer-copy">© <span data-current-year></span> Brasa & Aroma. Todos los derechos reservados.</p></div></footer>
+  <button class="back-to-top" type="button" aria-label="Volver arriba" data-back-to-top>↑</button><script type="module" src="js/main.js"></script>
+</body>
+</html>
